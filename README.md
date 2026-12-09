@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg" alt="Hi, I'm Abhimithra Talla, Senior Data Scientist and AI developer" width="100%"/>
+<img src="./assets/hero.svg" alt="Hi, I'm Abhimithra Talla, Data Scientist and AI developer" width="100%"/>
 
 <br/><br/>
 
@@ -29,17 +29,6 @@
 <tr><td><a href="https://github.com/Abhimithra/DecisionTree-and-RandomForest-Classifier-using-Lending-Club-Data"><b>Lending Club Classifier</b></a></td><td>Decision tree and random forest models for loan outcomes</td><td><code>Python</code> <code>scikit-learn</code></td></tr>
 <tr><td><a href="https://github.com/Abhimithra/Analyzing-Boston-Cab-Data"><b>Boston Cab Analysis</b></a></td><td>Exploratory analysis of Boston ride data and pricing</td><td><code>Python</code> <code>Pandas</code></td></tr>
 </table>
-
-<details>
-<summary><b>💼 Selected work at TCS and before</b></summary>
-
-- **Cancer research data.** Python pipelines that connect DICOM imaging studies with clinical spreadsheets in Amazon S3, so researchers can follow a patient's scans, therapies and tumor responses on one timeline.
-- **Budget validation.** Led seven developers building a React and Flask app that retrieves similar historical adjustments and suggests corrections as planners enter figures. Cut manual data entry by about 30 hours a week.
-- **Drug reimbursement reports.** AWS Textract plus LangChain with GPT-4 and Claude 3 to identify initiation, renewal and pricing criteria in CADTH reports. Improved extraction efficiency by 40%.
-- **Clinical trial operations.** SQL reconciliation rules with Isolation Forest and clustering to flag headcount and resource discrepancies, saving about 40 hours of review a month.
-- **Background.** Data Analyst at Vedanta Resources (SQL, Tableau). M.S. Business Analytics (Data Science), UT Dallas. B.Tech. (Hons.) Chemical Engineering, IIT Dhanbad.
-
-</details>
 
 <div align="center">
 
